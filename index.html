@@ -1,0 +1,32 @@
+<html>
+  <body>
+    <div class="container">
+      <h1>TIP CALCULATOR</h1>
+      <div class="wrapper">
+
+        <p>Bill Amount:</p>
+        <input type="text" id="amount"> $
+        <p>How was the service?</p>
+        <select id="services">
+          <option selected disabled hidden>
+            Select
+          </option>
+          <option value="0.25">Perfect</option>
+          <option value="0.20">Exellent</option>
+          <option value="0.15">Good</option>
+          <option value="0.10">Bad</option>
+          <option value="0.05">Terrible</option>
+        </select>
+        <p>Size of party</p>
+        <input type="text" id"party">
+        <button id="calculate">Calculate</button>
+      </div>
+
+      <div class="tip">
+        <p>Tip Amount</p>
+        <span id="total">0</span>$
+        <span id="each">each</span>
+      </div>
+    </div>
+  </body>
+</html>
